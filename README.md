@@ -137,7 +137,7 @@ DEMS/
 ### 1. Clone the repository
 
 ``` bash
-git clone https://github.com/bhavikaacharya/dems.git
+git clone https://github.com/kriikx/dems.git
 ```
 
 ### 2. Open the project
@@ -158,7 +158,7 @@ The project is deployed using **GitHub Pages**.
 Live website:
 
 ``` text
-https://bhavikaacharya.github.io/dems/
+https://kriikx.github.io/dems/
 ```
 
 ## 🎯 Project Objective
@@ -186,7 +186,7 @@ interactions shown in the application.
 
 ## 👨‍💻 Author
 
-**Bhavika Acharya**
+**Kumar Krish**
 
 ## 📄 License
 
