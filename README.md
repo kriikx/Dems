@@ -10,7 +10,7 @@ The project is a frontend-based web application and is deployed using
 ## 🌐 Live Demo
 
 **Diamond Employee Management System:**\
- https://kriikx.github.io/Dems/ Last deployed by @kriikx krii
+ https://kriikx.github.io/Dems/ 
 
 ## 📸 Dashboard Preview
 <img width="1915" height="970" alt="dashboard" src="https://github.com/user-attachments/assets/6c416650-25b3-4f05-8490-f9cd7741051a" />
