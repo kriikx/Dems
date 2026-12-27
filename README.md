@@ -158,7 +158,7 @@ The project is deployed using **GitHub Pages**.
 Live website:
 
 ``` text
-https://kriikx.github.io/dems/
+https://kriikx.github.io/Dems/
 ```
 
 ## 🎯 Project Objective
